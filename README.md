@@ -30,6 +30,11 @@ tu_proyecto/
 
 ---
 
+## Diagrama de clases
+
+![](.\Diagrama-Clases.png)
+---
+
 ## 🔄 Flujo del Programa
 
 1. **Main**
