@@ -32,7 +32,8 @@ tu_proyecto/
 
 ## Diagrama de clases
 
-![](.\Diagrama-Clases.png)
+![Diagrama de Clases](Diagrama-Clases.png)
+
 ---
 
 ## 🔄 Flujo del Programa
